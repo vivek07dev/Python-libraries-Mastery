@@ -33,7 +33,7 @@
 
 # print(var1)
 
-# # single data to find series...
+# # .....single data to find series...
 
 # import pandas as pd
 # a = pd .Series(12)
